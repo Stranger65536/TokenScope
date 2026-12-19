@@ -2,6 +2,9 @@
 
 TokenScope is an independent, read-only mobile dashboard for a [Javis603/token-monitor](https://github.com/Javis603/token-monitor) Cloudflare Worker. It reads the same usage summaries as other hub clients. Existing desktop apps or agents must already be uploading usage. You can try the dashboard without a hub by choosing **Explore demo**.
 
+<img width="539" height="683" alt="image" src="https://github.com/user-attachments/assets/0215724d-9e79-41d0-b923-510f27e8fc9e" />
+
+
 ## First connection
 
 1. Use a phone with Android 8.0 or newer and an up-to-date Android System WebView. Install the signed APK or run the project from Android Studio.
