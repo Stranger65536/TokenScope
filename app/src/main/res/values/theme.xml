@@ -1,0 +1,12 @@
+<resources>
+    <string name="app_name">TokenScope</string>
+    <color name="base">#0B0E14</color>
+    <style name="Theme.TokenScope" parent="android:style/Theme.Material.NoActionBar">
+        <item name="android:colorAccent">#62E6C5</item>
+        <item name="android:windowBackground">@color/base</item>
+        <item name="android:navigationBarColor">@color/base</item>
+        <item name="android:statusBarColor">@color/base</item>
+        <item name="android:windowLightStatusBar">false</item>
+        <item name="android:windowNoTitle">true</item>
+    </style>
+</resources>
